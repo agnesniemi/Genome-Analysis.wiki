@@ -20,7 +20,8 @@ STEPS (BASIC):
 6. Functional annotation
 7. Analysis of activity (expression levels) of different bins
 
-STEPS (EXTRA)
+STEPS (EXTRA):
+
 8. Abundance of different organisms/genomes
 9. Refine Taxonomic ID of assembled genomes
 10. Metabolic pathway reconstruction for chosen bins
