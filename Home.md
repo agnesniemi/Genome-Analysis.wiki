@@ -10,9 +10,12 @@ STEPS (BASIC):
 
 1. Reads preprocessing: trimming + quality check (before and after)
     a) filtering out adapter sequences and low quality bases (usually ends)
+    b) using FastQC
+    c) should already be trimmed, but otherwise use Trimmomatic
 2. Metagenome assembly
     a) assemble reads into contigs
     b) challenging due to multiple related species genomes?
+    c) using Spades?
 3. Binning
     a) sorting the findings into "bins", with one genome in each
 4. Quality check of assembly and bins
