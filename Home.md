@@ -29,3 +29,5 @@ STEPS (EXTRA):
 12. Comparisons across bins (pathways, expression of certain gene groups, etc)
 13. Comparative genomics
 14. Ortholog gene clustering of bins
+
+include specifics about data management
