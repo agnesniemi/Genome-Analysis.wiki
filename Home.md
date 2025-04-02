@@ -18,6 +18,7 @@ STEPS (BASIC):
     c) using Spades?
 3. Binning
     a) sorting the findings into "bins", with one genome in each
+    b) using Metabat
 4. Quality check of assembly and bins
 5. Basic phylogenetic placement of bins (Taxonomic ID)
 6. Functional annotation
