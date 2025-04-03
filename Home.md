@@ -20,6 +20,7 @@ STEPS (BASIC):
     a) sorting the findings into "bins", with one genome in each
     b) using Metabat
 4. Quality check of assembly and bins
+    a) with CheckM
 5. Basic phylogenetic placement of bins (Taxonomic ID)
 6. Functional annotation
 7. Analysis of activity (expression levels) of different bins
