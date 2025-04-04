@@ -2,7 +2,7 @@
 
 **Objective**
 
-The aim of this project is to enhance the understanding of a bioinformatic pipeline, gaining insights into common methods ranging from data preprocessing and trimming to phylogenetic analysis. This will be achieved by re-analyzing the data from a study _Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”_ conducted by Thrash et. al., (2017).
+The aim of this project is to enhance the understanding of a bioinformatic pipeline, gaining insights into common methods ranging from data preprocessing and trimming to phylogenetic analysis. This will be achieved by re-analyzing the data and re-evaluating the biological conclusions from a study _Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”_ conducted by Thrash et. al., (2017).
 
 **Sample and data**
 
