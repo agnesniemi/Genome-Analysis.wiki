@@ -1,7 +1,12 @@
 Overview of the project
-- Goals
-- Type of sample
-- Type of data
+
+**Objective**
+The aim of this project is to enhance the understanding of a bioinformatic pipeline, gaining insights into common methods ranging from data preprocessing and trimming to phylogenetic analysis. This will be achieved by re-analyzing the data from a study _Metabolic Roles of Uncultivated Bacterioplankton Lineages in the Northern Gulf of Mexico “Dead Zone”_ conducted by Thrash et. al., (2017).
+
+**Sample and data**
+The data to be analyzed were collected as water samples from six different sites between Atchafalaya bay and Terrebonne bay in the northern Gulf of Mexico (Thrash et. al., 2017). More precisely, the samples originated from the bottom waters at stations D1, D2, D3, E2, E2A and E4 at depths ranging from 8-30 meters. The chosen geographical region experienced seasonal hypoxia in 2013, and during the sampling the concentration of dissolved oxygen (DO) ranged between ~2.2 to 132 µmol · kg^-1. Further, these samples were filtered and purified, and the RNA was rRNA reduced and reverse transcribed into cDNA before sequenced with Illumina HiSeq 2000. DNA and RNA were sequenced separately, and the resulting sequences are available at the NCBI SRA repository with accession numbers SAMN05791315 to SAMN05791320 for the DNA and SAMN05791321 to SAMN05791326 for the RNA. 
+
+Analysis and softwares
 - Which analyses / softwares
 - Time frame
 - Attention to checkpoints
@@ -9,4 +14,5 @@ Overview of the project
 - Data management plan
 
 Table 1: Time management plan
-<img width="630" alt="Skärmavbild 2025-04-03 kl  08 49 42" src="https://github.com/user-attachments/assets/362e70c0-ce0c-4022-a2b8-58b28a3320b8" />
+
+<img width="449" alt="Skärmavbild 2025-04-04 kl  10 36 20" src="https://github.com/user-attachments/assets/f1c4e787-9dc0-462f-ac5a-642f6860e107" />
