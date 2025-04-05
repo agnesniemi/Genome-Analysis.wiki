@@ -10,6 +10,8 @@ The data to be analyzed were collected as water samples from six different sites
 
 **Analysis pipeline and associated softwares**
 
+The general procedure of this project is displayed as a flowchart in Figure 1. Here, the different actions to be performed with the data is illustrated, as well as corresponding methods to achieve them.
+
 <img width="384" alt="Skärmavbild 2025-04-04 kl  10 45 40" src="https://github.com/user-attachments/assets/b0c8e71b-8eba-4890-82bf-e24fa141b89c" />
 
 Figure 1: An analysis pipeline describing which procedures to be performed on the data, from preprocessing to the different analyses.
