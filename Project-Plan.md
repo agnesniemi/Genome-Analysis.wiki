@@ -22,7 +22,7 @@ Figure 1: An analysis pipeline describing which procedures to be performed on th
 - Plan for long running times
 - Data management plan
 
-In the time management plan in Table 1, the different steps from the pipeline are listed along with allocated time (dates and estimated time consumption). Ideally, the different analyses are performed before or at that date. Orange rows indicate mandatory lab sessions, to more strictly follow up with the plan. 
+In the time management plan in Table 1, the different steps from the pipeline are listed along with allocated time (dates and estimated time consumption). Ideally, the different analyses are performed before or at that date. The table is color coordinated, with green as completed, yellow as ongoing and gray as remaining. Orange rows indicate mandatory lab sessions, to more strictly follow up with the plan. 
 
 Table 1: Time management plan
 
