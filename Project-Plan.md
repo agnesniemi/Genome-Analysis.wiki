@@ -11,12 +11,15 @@ The data to be analyzed were collected as water samples from six different sites
 **Analysis pipeline and associated softwares**
 
 <img width="384" alt="Skärmavbild 2025-04-04 kl  10 45 40" src="https://github.com/user-attachments/assets/b0c8e71b-8eba-4890-82bf-e24fa141b89c" />
+Figure 1: An analysis pipeline describing the different procedures from preprocessing to the different analyses to be performed on the data.
 
 - Which analyses / softwares
 - Time frame
 - Attention to checkpoints
 - Plan for long running times
 - Data management plan
+
+In the time management plan in Table 1, the different steps from the pipeline are listed along with allocated time (dates and estimated time consumptions). Ideally, the different analyses are performed before or at that date. Orange rows indicate mandatory lab sessions, to more strictly follow up with the plan. 
 
 Table 1: Time management plan
 
