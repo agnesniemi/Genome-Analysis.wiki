@@ -12,7 +12,7 @@ The data to be analyzed were collected as water samples from six different sites
 
 <img width="384" alt="Skärmavbild 2025-04-04 kl  10 45 40" src="https://github.com/user-attachments/assets/b0c8e71b-8eba-4890-82bf-e24fa141b89c" />
 
-Figure 1: An analysis pipeline describing the different procedures from preprocessing to the different analyses to be performed on the data.
+Figure 1: An analysis pipeline describing which procedures to be performed on the data, from preprocessing to the different analyses.
 
 - Which analyses / softwares
 - Time frame
