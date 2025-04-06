@@ -16,12 +16,6 @@ The general procedure of this project is disclosed as a flowchart in Figure 1. H
 
 Figure 1: An analysis pipeline describing which procedures to be performed on the data, from preprocessing to the different analyses.
 
-- Which analyses / softwares
-- Time frame
-- Attention to checkpoints
-- Plan for long running times
-- Data management plan
-
 In the time management plan in Table 1, the different steps from the pipeline are listed along with allocated time (dates and estimated time consumption). Ideally, the different analyses are performed before or at that date. The table is color coordinated, with green as completed, yellow as ongoing and gray as remaining. Orange rows indicate mandatory lab sessions, to more strictly follow up with the plan. 
 
 Table 1: Time management plan
