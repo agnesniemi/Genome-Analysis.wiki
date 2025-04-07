@@ -12,7 +12,7 @@ The data to be analyzed were collected as water samples from six different sites
 
 The general procedure of this project is disclosed as a flowchart in Figure 1. Here, the different actions to be performed with the data are illustrated, as well as corresponding methods to achieve them.
 
-<img width="397" alt="Skärmavbild 2025-04-07 kl  14 46 02" src="https://github.com/user-attachments/assets/2dfce250-0d66-46f4-97f8-5a5cd15a6bdc" />
+<img width="530" alt="Skärmavbild 2025-04-07 kl  16 07 12" src="https://github.com/user-attachments/assets/0321d99c-8d4a-42ab-a79f-84cb340aa46a" />
 
 Figure 1: An analysis pipeline describing which procedures to be performed on the data, from preprocessing to the different analyses.
 
@@ -24,3 +24,36 @@ Table 1: Time management plan
 
 
 **Data Management Plan**
+
+genome_analyses/  
+├── analyses  
+│   ├── 01_preprocessing  
+│   │   ├── trimming_software  
+│   │   │   ├── conditionA.trim.fastq.gz -> ../../../data/trimmed_data/SRR00001.trimmed.fastq.gz  
+│   │   │   └── conditionB.trim.fastq.gz -> ../../../data/trimmed_data/SRR00002.trimmed.fastq.gz  
+│   │   ├── fastqc_raw  
+│   │   │   └── fastqc_report.txt  
+│   │   └── fastqc_trim  
+│   │       └── fastqc_report.txt  
+│   ├── 02_metagenome_assembly  
+│   │   ├── assembly_softwareA_settingsX  
+│   │   └── assembly_softwareB_settingsX  
+│   └── 03_structural_annotation  
+│       └── annotation_software_settingsX  
+├── code  
+│   ├── 0_gather_data.sh  
+│   ├── 1_preprocessing.sh  
+│   ├── 2_genome_assembly.sh  
+│   └── 3_structural_annotation.sh  
+└── data  
+    ├── metadata  
+    │   └── sample_information.csv  
+    ├── raw_data  
+    │   ├── SRR000002.fastq.gz  
+    │   └── SRR00001.fastq.gz  
+    └── trimmed_data  
+        ├── SRR00001.trimmed.fastq.gz  
+        └── SRR00002.trimmed.fastq.gz  
+
+
+
