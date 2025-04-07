@@ -12,7 +12,7 @@ The data to be analyzed were collected as water samples from six different sites
 
 The general procedure of this project is disclosed as a flowchart in Figure 1. Here, the different actions to be performed with the data are illustrated, as well as corresponding methods to achieve them.
 
-<img width="404" alt="Skärmavbild 2025-04-07 kl  13 24 10" src="https://github.com/user-attachments/assets/9f813e7e-8b46-41a9-b052-ef16f7fa2ad2" />
+<img width="397" alt="Skärmavbild 2025-04-07 kl  14 46 02" src="https://github.com/user-attachments/assets/2dfce250-0d66-46f4-97f8-5a5cd15a6bdc" />
 
 Figure 1: An analysis pipeline describing which procedures to be performed on the data, from preprocessing to the different analyses.
 
