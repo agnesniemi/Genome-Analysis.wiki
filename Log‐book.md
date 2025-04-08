@@ -6,7 +6,9 @@
 |04-04-2025 | Project plan | 4 |
 |05-04-2025 | Project plan | 1 |
 |06-04-2025 | Project plan | 2.5 |
-|07-04-2025 | Project plan |  |
+|07-04-2025 | Project plan | 4 |
+|08-04-2025 | Preprocessing |  |
+
 
 To do next: 
 1. Create symbolic links to the data (4 to the DNA, 4 to the RNA)
