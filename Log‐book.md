@@ -11,6 +11,7 @@
 
 
 To do next: 
+
 0. Correct according to feedback
 1. Create symbolic links to the data (4 to the DNA, 4 to the RNA)
 2. Check if pipeline looks okay
