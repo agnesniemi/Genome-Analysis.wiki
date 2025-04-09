@@ -8,7 +8,7 @@
 |06-04-2025 | Project plan | 2.5 |
 |07-04-2025 | Project plan | 4 |
 |08-04-2025 | Creating symbolic links | 1.5 |
-|08-04-2025 | Preprocessing |  |
+|08-04-2025 | Correcting project plan | 1.5 |
 
 
 To do next: 
