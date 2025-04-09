@@ -20,7 +20,7 @@ In the time management plan in Table 1, the different steps from the pipeline ar
 
 Table 1: Time management plan
 
-<img width="449" alt="Skärmavbild 2025-04-04 kl  10 36 20" src="https://github.com/user-attachments/assets/f1c4e787-9dc0-462f-ac5a-642f6860e107" />
+<img width="446" alt="Skärmavbild 2025-04-09 kl  13 22 29" src="https://github.com/user-attachments/assets/56998ab2-81c2-4d63-ad35-9fa89303cfd2" />
 
 
 **Data Management Plan**
