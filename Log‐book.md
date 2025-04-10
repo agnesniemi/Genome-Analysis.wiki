@@ -11,6 +11,8 @@
 |08-04-2025 | Correcting project plan | 1.5 |
 |10-04-2025 | Learning about batch scripts | 3.5 |
 |10-04-2025 | FastQC | 0.5 |
+|10-04-2025 | Working on a functioning Megahit script| 5 |
+
 
 
 
