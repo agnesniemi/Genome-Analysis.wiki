@@ -17,3 +17,4 @@ To do next:
 2. Check if pipeline looks okay
 3. Structure directories (data management plan)
 4. Run FastQC
+5. Run Megahit
