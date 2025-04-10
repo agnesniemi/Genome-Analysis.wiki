@@ -16,5 +16,6 @@ To do next:
 1. Correct according to feedback
 2. Check if pipeline looks okay
 3. Structure directories (data management plan)
+3.5 How to run a batch job? Switching to Snowy cluster?
 4. Run FastQC
 5. Run Megahit
