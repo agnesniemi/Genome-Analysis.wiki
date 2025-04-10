@@ -9,13 +9,13 @@
 |07-04-2025 | Project plan | 4 |
 |08-04-2025 | Creating symbolic links | 1.5 |
 |08-04-2025 | Correcting project plan | 1.5 |
+|10-04-2025 | Learning about batch scripts | 3.5 |
+|10-04-2025 | FastQC | 0.5 |
+
 
 
 To do next: 
 
-1. Correct according to feedback
-2. Check if pipeline looks okay
-3. Structure directories (data management plan)
-3.5 How to run a batch job? Switching to Snowy cluster?
-4. Run FastQC
-5. Run Megahit
+1. Copy FastQC files to local computer
+2. Analyse files, does quality seem good enough?
+3. Run Megahit
