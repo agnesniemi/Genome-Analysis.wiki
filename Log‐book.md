@@ -19,3 +19,4 @@ To do next:
 1. Copy FastQC files to local computer
 2. Analyse files, does quality seem good enough?
 3. Run Megahit
+4. Trim RNA
