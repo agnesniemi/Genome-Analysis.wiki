@@ -12,6 +12,8 @@
 |10-04-2025 | Learning about batch scripts | 3.5 |
 |10-04-2025 | FastQC | 0.5 |
 |10-04-2025 | Working on a functioning Megahit script| 5 |
+|22-04-2025 | Working on a functioning QUAST script| 4 |
+
 
 
 
@@ -19,5 +21,6 @@
 To do next: 
 
 1. Analyse Megahit results
-2. Binning
-3. Trim RNA
+2. Look at the QUAST results
+3. Binning
+4. Trim RNA
