@@ -14,7 +14,7 @@
 |10-04-2025 | Working on a functioning Megahit script| 5 |
 |22-04-2025 | Working on a functioning QUAST script| 4 |
 |25-04-2025 | Reading about MetaBat and bwa| 3 |
-|26-04-2025 | Writing the bwa and MetaBat script |  |
+|26-04-2025 | Writing the bwa and MetaBat script | 3 |
 
 
 
