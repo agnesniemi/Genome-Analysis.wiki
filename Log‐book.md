@@ -15,6 +15,8 @@
 |22-04-2025 | Working on a functioning QUAST script| 4 |
 |25-04-2025 | Reading about MetaBat and bwa| 3 |
 |26-04-2025 | Writing the bwa and MetaBat script | 3 |
+|02-05-2025 | Working on the prokka script | 4.5 |
+
 
 
 
@@ -24,7 +26,5 @@
 
 To do next: 
 
-1. Analyse Megahit results
-2. Look at the QUAST results
-3. Binning
-4. Trim RNA
+1. Trim RNA
+2. Htseq
