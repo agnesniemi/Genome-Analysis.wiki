@@ -24,6 +24,6 @@
 
 To do next: 
 
-1. check QC of trimmed rna
+1. bwa (mapping)
 2. Htseq
 3. phylogenetic placement (GTDB-Tk)
