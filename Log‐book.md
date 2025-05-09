@@ -24,7 +24,9 @@
 
 
 
+
 To do next: 
 
 1. Trim RNA
 2. Htseq
+3. phylogenetic placement (GTDB-Tk)
