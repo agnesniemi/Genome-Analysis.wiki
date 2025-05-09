@@ -16,10 +16,7 @@
 |25-04-2025 | Reading about MetaBat and bwa| 3 |
 |26-04-2025 | Writing the bwa and MetaBat script | 3 |
 |02-05-2025 | Working on the prokka script | 4.5 |
-
-
-
-
+|09-05-2025 | Trimmomatic script, organization of files and FastQC for trimmed rna | 7 |
 
 
 
@@ -27,6 +24,6 @@
 
 To do next: 
 
-1. Trim RNA
+1. check QC of trimmed rna
 2. Htseq
 3. phylogenetic placement (GTDB-Tk)
