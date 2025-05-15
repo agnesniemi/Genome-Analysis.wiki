@@ -18,6 +18,7 @@
 |02-05-2025 | Working on the prokka script | 4.5 |
 |09-05-2025 | Trimmomatic script, organization of files and FastQC for trimmed rna | 7 |
 |13-05-2025 | Choosing bins for further analysis* and working on script for mapping | 2.5 |
+|14-05-2025 | Working on the expression analysis script (HtSeq) | 4 |
 
 
 * The bins chosen were the ones with a completeness above 70% and a contamination less than 30%.
@@ -29,6 +30,6 @@
 
 To do next: 
 
-1. bwa (mapping)
-2. Htseq
-3. phylogenetic placement (GTDB-Tk)
+1. Htseq
+2. phylogenetic placement (GTDB-Tk)
+3. Choosing extra analyses?
