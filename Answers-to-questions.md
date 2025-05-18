@@ -30,9 +30,7 @@ an assembly? If so, what would they mean?
 ### Assembly evaluation
 12. What are the measures that we can use to summarize the quality of an
 assembly? Name and explain at least three.
-13. How does your assembly compare with the reference assembly? What could
-have caused the differences?
-14. Do you think your assembly is better/worse than the public one?
+
 ### Binning
 15. Metabat uses information about the contig coverage and tetranucleotide
 frequency to classify contigs into bins. What are they?
@@ -49,11 +47,6 @@ contamination of your genomes?
 19. What types of features are detected by the software? Would you trust the
 prediction of some features over others and why?
 20. Why is it more difficult to do the functional annotation in eukaryotic genomes?
-21. How can you evaluate the quality of the obtained functional annotation?
-### Homology search
-22. What available variants of Blast+ are out there and what type of
-query/database do they use?
-23. How relevant is the output format that you choose?
 ### Phylogenetic placement
 24. How precise are the taxonomic IDs you got?
 a. How could you improve them?
@@ -66,7 +59,6 @@ instead of SAM files?
 that is?
 27. What do you interpret from your read coverage differences across the
 genome?
-28. Do you see big differences between replicates?
 ### Read counting
 29. In the metagenomics project, the data doesn’t offer enough statistical power
 for a differential expression analysis. Why not? What can you still tell from the
