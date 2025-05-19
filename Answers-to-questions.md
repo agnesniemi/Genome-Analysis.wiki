@@ -12,7 +12,9 @@ evaluation” and “Phylogenetic placement”
 ### Reads quality control
 1. What is the structure of a FASTQ file? How is the quality of the data stored in
 the FASTQ files and how are paired reads identified?
+A. The FASTQ file is storing sequencing results and is formatted in such a way that each read occupy 3-4 rows of information. The first row is an identifier, the next is the sequence (consisting of A, T, G, C and N). Next is either another row with the identifier (optional) or the scoring comes directly after. The scoring is base wise and is encoded in ASCII format, meaning that there are the same number of characters in the scoring line as in the sequence line, and each character can be translated to a phred-score. Further, paired reads are identified due to their similar identifiers across two different files. In our case these are eg. @SRR4342137.2/1 ... and @SRR4342137.2/2 ... where the 1 or 2 is indicating forward and reverse respectively.
 2. What is read preprocessing?
+
 3. What parameters are of interest when looking into read quality?
 ### Genome and Metagenome Assembly
 4. What does it mean to assemble genomic reads and what should the output
