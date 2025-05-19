@@ -13,6 +13,8 @@ evaluation” and “Phylogenetic placement”
 **1. What is the structure of a FASTQ file? How is the quality of the data stored in**
 **the FASTQ files and how are paired reads identified?**
 A. The FASTQ file is storing sequencing results and is formatted in such a way that each read occupy 3-4 rows of information. The first row is an identifier, the next is the sequence (consisting of A, T, G, C and N). Next is either another row with the identifier (optional) or the scoring comes directly after. The scoring is base wise and is encoded in ASCII format, meaning that there are the same number of characters in the scoring line as in the sequence line, and each character can be translated to a phred-score. Further, paired reads are identified due to their similar identifiers across two different files. In our case these are eg. @SRR4342137.2/1 ... and @SRR4342137.2/2 ... where the 1 or 2 is indicating forward and reverse respectively.
+
+
 **2. What is read preprocessing?**
 A. Reads preprocessing is when we trim away unwanted reads or part of reads due to low quality or adapters. In my case I trimmed away the Illumina adapters from the rna reads and ends where the phred score was less than 3. In addition, a sliding window of 4 bases were used to check the reads, and if the score went below 20 within that window, the read was cut. I choose to only keep reads that ended up being longer than 40 and where both reads in a pair passed these condition. This preprocessiing is performed to obtain higher overall quality of the reads that are going to further analysis. Lower quality reads could cause poor alignments and therefor skew nextcoming analyses.
 3. What parameters are of interest when looking into read quality?
