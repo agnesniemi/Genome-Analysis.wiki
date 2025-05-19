@@ -17,10 +17,16 @@ A. The FASTQ file is storing sequencing results and is formatted in such a way t
 
 **2. What is read preprocessing?**
 A. Reads preprocessing is when we trim away unwanted reads or part of reads due to low quality or adapters. In my case I trimmed away the Illumina adapters from the rna reads and ends where the phred score was less than 3. In addition, a sliding window of 4 bases were used to check the reads, and if the score went below 20 within that window, the read was cut. I choose to only keep reads that ended up being longer than 40 and where both reads in a pair passed these condition. This preprocessiing is performed to obtain higher overall quality of the reads that are going to further analysis. Lower quality reads could cause poor alignments and therefor skew nextcoming analyses.
-3. What parameters are of interest when looking into read quality?
+
+
+**3. What parameters are of interest when looking into read quality?**
+A. Looking into read quality, there are several parameters of interest. Firstly, the Phred score for each base. Low Phred scores indicate higher probability that the base call is incorrect, while higher scores indicate higher confidence. With these Phred scores, one can see trends either looking at per base quality score, which can tell if certain regions seem to have lower confidence, typically around the ends. Or one can look at the average sequence score for all sequences to get an overall view of if the reads are of quality. One can also look at GC content, and if they are at unexpected levels, there might be contamination. Moreover, one can look at the adapter content to see of the adapters need to be trimmed, or the N content to get further information about the quality of the base calling. In addition, the level of duplication is a valuable parameter to identify if PCR were over amplifying or to find out if there could have been technical artifacts. Lastly, on trimmed reads, one can look at the length distribution to see if the read trimming was not terminated early.
+
 ### Genome and Metagenome Assembly
-4. What does it mean to assemble genomic reads and what should the output
-be?
+**4. What does it mean to assemble genomic reads and what should the output be?**
+A. Assembling genomic reads means reconstructing longer sequences from shorter ones. This is done by finding overlaps between the reads. The output are contigs, which (ideally) will be the size of the full length genetic sequence the reads were first taken from, eg entire chromosomes if sequenced from human or complete plasmids for bacterial genomes. For transcriptome-based sequencing (e.g., RNA-seq), the assembled sequences may represent transcripts of varying lengths rather than genomic regions.
+
+
 5. What information can you get from the plots and reports given by the
 assembler (if you get any)?
 6. What intermediate steps generate informative output about the assembly?
