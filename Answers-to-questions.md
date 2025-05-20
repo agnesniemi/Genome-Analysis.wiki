@@ -24,22 +24,30 @@ A. Looking into read quality, there are several parameters of interest. Firstly,
 
 ### Genome and Metagenome Assembly
 **4. What does it mean to assemble genomic reads and what should the output be?**
-A. Assembling genomic reads means reconstructing longer sequences from shorter ones. This is done by finding overlaps between the reads. The output are contigs, which (ideally) will be the size of the full length genetic sequence the reads were first taken from, eg entire chromosomes if sequenced from human or complete plasmids for bacterial genomes. For transcriptome-based sequencing (e.g., RNA-seq), the assembled sequences may represent transcripts of varying lengths rather than genomic regions.
+A. Assembling genomic reads means reconstructing longer sequences from shorter ones. This is done by finding overlaps between the reads. The output are contigs, which (ideally) will be the size of the full length genetic sequence the reads were first taken from, eg entire chromosomes if sequenced from human or complete plasmids for bacterial genomes. However, in practice this can be difficult to achieve, often resulting in fragmented genomes, or several contigs. For transcriptome-based sequencing (e.g., RNA-seq), the assembled sequences may represent transcripts of varying lengths rather than genomic regions.
 
 
 5. What information can you get from the plots and reports given by the
 assembler (if you get any)?
+
+
 6. What intermediate steps generate informative output about the assembly?
 7. How many contigs do you expect? How many do you obtain?
 8. What are “contigs”, “unitigs” and “scaffolds”?
 9. Do you expect the same result between different assemblers, for the same
 data?
 10. What does it mean that coverage of a genome is 98% at depth of 40X?
-11. Would you expect to see other letters than A, T, G, C in the DNA sequence of
-an assembly? If so, what would they mean?
+
+
+**11. Would you expect to see other letters than A, T, G, C in the DNA sequence of**
+**an assembly? If so, what would they mean?**
+A. Besides the A, T, G and C:s, there could be N:s, indicating that the base at that position is unknown due to for example low coverage.
+
 ### Assembly evaluation
-12. What are the measures that we can use to summarize the quality of an
-assembly? Name and explain at least three.
+**12. What are the measures that we can use to summarize the quality of an**
+**assembly? Name and explain at least three.**
+A. There are several ways to assess an assembly, for instance the total length of the assembly, the number of contigs, and the measures N50 and L50. Preferably the total length of the assembly should be the same as the expected genome size, otherwise it is a sign of missing pieces of the sequence or wrongful duplications.
+
 
 ### Binning
 15. Metabat uses information about the contig coverage and tetranucleotide
