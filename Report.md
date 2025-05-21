@@ -3,6 +3,7 @@
 
 ## 0. Introduction
 - For precise implementation details, please consult the code section.
+- The samples from the different sites were handled separately through the entire process to enable a comparison at the end. 
 
 ## 1. Preprocessing
 To elevate the chances of high quality results, the raw data was first quality controlled and preprocessed accordingly.
@@ -29,8 +30,11 @@ Figure 2: A compilation of the FastQC "per-base quality scores" for all trimmed 
 
 
 ## 2. Metagenome Assembly
+Processing the data from each site separately, the reads were assembled into contigs using MEGAHIT. The assembler was run with the options --k-min 21 --k-max 81 --k-step 20. Given that the DNA read lengths were primarily 101 base pairs, a minimum k-mer size of 21 was selected to ensure sensitivity, particularly for detecting low-abundance species. A maximum k-mer size of 81 was chosen to improve assembly accuracy and to better resolve repetitive regions. The step size of 20 allowed MEGAHIT to evaluate k-mer sizes of 21, 41, 61, and 81, balancing the ability to identify an optimal k-mer size with computational efficiency. While using a smaller step size could offer finer granularity in k-mer selection, it would also increase computational demands and memory usage.
+
 
 ## 3. Quality Control of Assembly
+
 
 ## 4. Pre-Binning read alignment
 
