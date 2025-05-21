@@ -19,9 +19,14 @@ Regarding the untrimmed RNA reads, the FastQC report disclosed poor per-base qua
 Figure 2: A compilation of the FastQC "per-base quality scores" for all untrimmed RNA reads (both forward and reverse for both sites).
 
 ### 1.2 RNA trimming
-To enhance the quality of the RNA reads, trimming was employed. 
+To enhance the quality of the RNA reads, trimming was employed. Considering the FastQC report, the primary concerns to handle were the presence of the adapters, duplicate reads and the low quality at the ends. To achieve this, Trimmomatic/0.39 was run in paired end (PE) mode with ILLUMINACLIP:$ADAPTERS:2:30:10 to remove adapters and LEADING:3 TRAILING:3 SLIDINGWINDOW:4:20 MINLEN:40 to obtain an overall high quality. The settings for the adapter removal means that 2 mismatches are allowed, the palindromic clip threshold is 30 and the simple clip threshold is 10. The LEADING:3 and TRAILING:3 means that the bases at the ends are clipped as long as they hold a score of 3 or less, while SLIDINGWINDOW:4:20 uses a sliding window of 4 bases, and if the quality falls below 20 the read is clipped. Ultimately, MINLEN:40 ensures that only reads longer than 40 bp are kept. Besides this, only the reads where both pairs survived the trimming were used in upcoming analyses. 
 
 ### 1.3 Post-Trimming Quality Control
+The post-trimming quality control showed enhanced quality of all measures. Namely, the adapter content went from ranging between 25-35 percent to 1.5-3 percent, there was minimal N-content and the overall per-base quality was enhanced, in particular at the previously problematic ends (Figure 3). The level of duplicate sequences was reduced; however, FastQC still reports warnings related to duplication.
+
+![multiqc_trim_rna](https://github.com/user-attachments/assets/3d2e5703-158e-4394-93d1-86b2b413b99d)
+Figure 2: A compilation of the FastQC "per-base quality scores" for all trimmed RNA reads (both forward and reverse for both sites).
+
 
 ## 2. Metagenome Assembly
 
