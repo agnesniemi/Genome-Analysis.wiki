@@ -2,7 +2,7 @@
 
 
 ## 0. Introduction
-
+- For precise implementation details, please consult the code section.
 
 ## 1. Preprocessing
 To elevate the chances of high quality results, the raw data was first quality controlled and preprocessed accordingly.
@@ -19,6 +19,7 @@ Regarding the untrimmed RNA reads, the FastQC report disclosed poor per-base qua
 Figure 2: A compilation of the FastQC "per-base quality scores" for all untrimmed RNA reads (both forward and reverse for both sites).
 
 ### 1.2 RNA trimming
+To enhance the quality of the RNA reads, trimming was employed. 
 
 ### 1.3 Post-Trimming Quality Control
 
