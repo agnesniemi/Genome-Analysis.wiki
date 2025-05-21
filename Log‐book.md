@@ -31,5 +31,6 @@
 
 To do next: 
 
-1. Eggnogg mapper?
-3. Choosing extra analyses?
+1. Finish wiki
+2. Eggnogg mapper?
+3. Abundance analysis of bins (with bwa)
