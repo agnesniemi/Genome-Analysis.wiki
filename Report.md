@@ -172,8 +172,13 @@ Location D1 bins: 6, 7, 11, 13, 18, 22, 26, 32, 33, 36, 37
 Location D3 bins: 4, 8, 10, 13, 15, 16, 19, 20, 22, 23, 40, 45
 
 ## 7. Annotation
-what the genomes do (and where)
- bin 40 discarded due to lacking material, no tsv or txt file (or gff file)
+To functionally annotate the high-quality bins identified in the previous step, Prokka was used to predict and annotate genomic features such as coding sequences (CDS), transfer RNAs (tRNAs), ribosomal RNAs (rRNAs), and transfer-messenger RNA (tmRNA). The presence and abundance of these features were quantified for each bin and are summarized in Table 5 and Table 6, corresponding to samples from locations D1 and D3, respectively.
+
+Overall, a substantial number of CDSs were identified across most bins, reflecting the typical gene-rich nature of prokaryotic genomes. The number of tRNAs also appeared within expected ranges, supporting the completeness of the annotations. However, rRNAs and tmRNAs were less frequently detected, which could indicate fragmentation in assemblies.
+
+When comparing bins between the two locations, D3 generally exhibited higher CDS counts and larger total base pair lengths, potentially reflecting more complete or complex genomes. For instance, bins such as bin_15 and bin_23 from D3 contained more than 2,700 predicted CDSs, indicating highly gene-dense bins.
+
+One exception was bin_40, which was excluded from Prokka-based analysis due to insufficient or missing input material. As a result, no annotation files (e.g., .gff, .tsv, or .txt) were generated for this bin, and it was omitted from Tables 5 and 6.
 
 Table 5: A summary of the prokka annotation result for the selected bins for location D1.
 Bin | CDS | tRNA | rRNA | tmRNA | Contigs | Bases
