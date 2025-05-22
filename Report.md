@@ -212,6 +212,38 @@ Next, the RNA mapping was conducted to
 
 ## 9. Expression Analysis
 How much the different genes are expressed
+the prokka annotation together with the read counting
+
+Table 7:
+| Sample_Bin       | Total_Expressed_Genes | Hypothetical_Proteins | %_Hypothetical | Top_Expressed_Product                                  | Top_Count |
+|------------------|------------------------|------------------------|----------------|--------------------------------------------------------|-----------|
+| D1_bin_11        | 34                     | 4                      | 11.76%         | cytosol aminopeptidase                                 | 171       |
+| D1_bin_13        | 9                      | 0                      | 0.00%          | Chaperone protein DnaK                                 | 29        |
+| D1_bin_18        | 18                     | 3                      | 16.67%         | hypothetical protein                                   | 4548      |
+| D1_bin_22        | 11                     | 3                      | 27.27%         | hypothetical protein                                   | 288       |
+| D1_bin_26        | 31                     | 6                      | 19.35%         | Ferredoxin                                             | 41        |
+| D1_bin_32        | 26                     | 9                      | 34.62%         | hypothetical protein                                   | 673       |
+| D1_bin_33        | 184                    | 113                    | 61.41%         | hypothetical protein                                   | 1456      |
+| D1_bin_36        | 6                      | 0                      | 0.00%          | Negative regulator of genetic competence ClpC/MecB     | 61        |
+| D1_bin_37        | 10                     | 6                      | 60.00%         | hypothetical protein                                   | 93        |
+| D1_bin_6         | 28                     | 15                     | 53.57%         | hypothetical protein                                   | 424       |
+| D1_bin_7         | 359                    | 203                    | 56.55%         | hypothetical protein                                   | 2848      |
+
+Table 8: 
+| Sample_Bin     | Total_Expressed_Genes | Hypothetical_Proteins | %_Hypothetical | Top_Expressed_Product                                  | Top_Count |
+|----------------|------------------------|------------------------|----------------|--------------------------------------------------------|-----------|
+| D3_bin_10      | 32                     | 8                      | 25.00%         | Alpha-keto acid-binding periplasmic protein TakP       | 52        |
+| D3_bin_13      | 51                     | 18                     | 35.29%         | Chaperone protein DnaK                                 | 96        |
+| D3_bin_15      | 6                      | 1                      | 16.67%         | 60 kDa chaperonin 1                                    | 14        |
+| D3_bin_16      | 21                     | 4                      | 19.05%         | Elongation factor Tu                                   | 88        |
+| D3_bin_19      | 6                      | 1                      | 16.67%         | hypothetical protein                                   | 15        |
+| D3_bin_20      | 23                     | 8                      | 34.78%         | Polyribonucleotide nucleotidyltransferase             | 98        |
+| D3_bin_22      | 117                    | 59                     | 50.43%         | hypothetical protein                                   | 98        |
+| D3_bin_23      | 7                      | 0                      | 0.00%          | 60 kDa chaperonin                                      | 45        |
+| D3_bin_45      | 30                     | 11                     | 36.67%         | hypothetical protein                                   | 97        |
+| D3_bin_4       | 54                     | 31                     | 57.41%         | 30S ribosomal protein S19                              | 88        |
+| D3_bin_8       | 6                      | 1                      | 16.67%         | Elongation factor Tu                                   | 26        |
+
 
 ## 10. Taxonomic ID
 phylogenetic placement of bin
