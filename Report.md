@@ -165,6 +165,7 @@ Table 4: Quality metrics for the bins obtained from location D3.
 | bin_7 | root (UID1) | 5656 | 56 | 24 | 56 | 0 | 0 | 0 | 0 | 0 | 0.00 | 0.00 | 0.00 |
 | bin_29 | root (UID1) | 5656 | 56 | 24 | 56 | 0 | 0 | 0 | 0 | 0 | 0.00 | 0.00 | 0.00 |
 
+Despite the large portion of small contigs in the assembly, some bins were of sufficient quality for reliably further analysis, although the 
 
 ## 7. Annotation
 
