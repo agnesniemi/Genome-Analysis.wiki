@@ -249,7 +249,43 @@ Table 8: Summary of gene expression in metagenome-assembled bins from site D3 (h
 
 
 ## 10. Taxonomic ID
-phylogenetic placement of bin
+
+For the phylogenetic placement of the bins, GTDB-Tk was used. GTDB-Tk compares assembled genomes to a curated set of reference genomes from the Genome Taxonomy Database (GTDB) by identifying and aligning a predefined set of conserved marker genes. The resulting concatenated alignments are placed into a reference phylogenetic tree. Based on the genome's placement in this tree, along with Average Nucleotide Identity (ANI) and Alignment Fraction (AF) metrics, each bin is assigned a taxonomic classification. If a genome is sufficiently similar to a known reference, it is assigned the corresponding taxonomic label; otherwise, it may be classified as taxonomically novel.
+
+Table 9 and 10 below summarize the taxonomic classification and genome comparison metrics for the higher quality selected bins. Each row represents a bin with its hierarchical taxonomic assignment from Domain down to Species level, where available. The Closest Genome Reference column provides the accession or identifier of the nearest known genome based on similarity comparisons. Two key genome similarity metrics are included: ANI, representing the percentage identity shared between the bin and its closest reference genome, AF, indicating the proportion of the genome aligned during comparison. The Assignment Status column categorizes each bin based on taxonomic resolution or novelty, such as "Same species" for high-confidence matches, "Taxonomic novelty" for potentially novel taxa, "Topology only" for bins classified primarily through phylogenetic tree placement without strong reference matches, or "Outside ANI radius" for those bins with related genomes but ANI below species-level thresholds. Cells with "N/A" indicate missing or unavailable data for those metrics or taxonomic ranks.
+
+
+Table 9: Phylogenetic placement of each bin from the location D1. 
+Bin | Domain | Phylum | Class | Order | Family | Genus | Species | Closest Genome Reference | ANI (%) | AF | Assignment Status
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+bin_6 | Archaea | Thermoplasmatota | Poseidoniia | Poseidoniales | Thalassarchaeaceae | MGIIb-O1 | MGIIb-O1 sp016845365 | GCA_016845365.1 | 83.6 | 0.429 | Outside ANI radius
+bin_7 | Archaea | Thermoproteota | Nitrososphaeria | Nitrososphaerales | Nitrosopumilaceae | Nitrosopumilus | Nitrosopumilus sp003702465 | GCA_003702465.1 | 99.0 | 0.923 | Same species
+bin_11 | Bacteria | Pseudomonadota | Alphaproteobacteria | Rhodobacterales | Rhodobacteraceae | CABZJG01 | CABZJG01 sp902525995 | GCA_902525995.1 | 97.3 | 0.595 | Same species
+bin_13 | Bacteria | Actinomycetota | Acidimicrobiia | Acidimicrobiales | Poriferisodaliceae | UBA6944 | UBA6944 sp002296525 | GCA_002296525.1 | 97.81 | 0.941 | Same species
+bin_18 | Bacteria | Actinomycetota | Acidimicrobiia | Acidimicrobiales | UBA8592 | UBA8592 | UBA8592 sp002380145 | GCA_011523005.1 | 98.08 | 0.924 | Same species
+bin_22 | Bacteria | Actinomycetota | Actinomycetes | S36-B12 | GCA-2699445 | GCA-2699445 | unassigned | GCA_022599915.1 | 91.16 | 0.804 | Outside ANI radius
+bin_26 | Bacteria | Cyanobacteriota | Cyanobacteriia | PCC-6307 | Cyanobiaceae | RCC307 | RCC307 sp000063525 | GCA_000063525.1 | 98.53 | 0.972 | Same species
+bin_32 | Bacteria | Marinisomatota | Marinisomatia | Marinisomatales | TCS55 | TCS55 | TCS55 sp001577025 | GCA_001577025.1 | 96.5 | 0.788 | Same species
+bin_33 | Archaea | Thermoproteota | Nitrososphaeria | Nitrososphaerales | Nitrosopumilaceae | Nitrosopelagicus | Nitrosopelagicus sp001627235 | GCA_001627235.1 | 97.76 | 0.455 | Same species
+bin_36 | Bacteria | Planctomycetota | Planctomycetia | Pirellulales | UBA1268 | QWPN01 | QWPN01 sp027592945 | GCA_027592945.1 | 99.61 | 0.907 | Same species
+bin_37 | Bacteria | Planctomycetota | Planctomycetia | Pirellulales | UBA1268 | UBA1268 | UBA1268 sp009922585 | GCA_009922585.1 | 98.94 | 0.834 | Same species
+
+Table 10: Phylogenetic placement of each bin from the location D3.
+Bin | Domain | Phylum | Class | Order | Family | Genus | Species | Closest Genome Reference | ANI (%) | AF | Assignment Status
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
+bin_4 | Bacteria | Marinisomatota | Marinisomatia | Marinisomatales | TCS55 | UBA2126 | unassigned | N/A | N/A | N/A | Topology only
+bin_8 | Archaea | Thermoplasmatota | Poseidoniia | Poseidoniales | Thalassarchaeaceae | unassigned | unassigned | N/A | N/A | N/A | Taxonomic novelty
+bin_10 | Bacteria | Pseudomonadota | Gammaproteobacteria | Chromatiales | Sedimenticolaceae | VMDJ01 | unassigned | N/A | N/A | N/A | Taxonomic novelty
+bin_13 | Bacteria | Marinisomatota | Marinisomatia | Marinisomatales | TCS55 | TCS55 | TCS55 sp001577025 | GCA_001577025.1 | 96.52 | 0.786 | Same species
+bin_15 | Bacteria | Planctomycetota | Planctomycetia | Pirellulales | UBA1268 | QWPN01 | QWPN01 sp027592945 | GCA_027592945.1 | 99.49 | 0.892 | Same species
+bin_16 | Bacteria | Bacteroidota | Bacteroidia | NS11-12g | UBA9320 | unassigned | unassigned | N/A | N/A | N/A | Taxonomic novelty
+bin_19 | Bacteria | Actinomycetota | Acidimicrobiia | Acidimicrobiales | Ilumatobacteraceae | Ilumatobacter_A | unassigned | N/A | N/A | N/A | Topology only
+bin_20 | Bacteria | Marinisomatota | UBA8477 | UBA8477 | JABMPR01 | JABMPR01 | unassigned | N/A | N/A | N/A | Topology only
+bin_22 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | Nitrohelix | unassigned | N/A | N/A | N/A | Topology only
+bin_23 | Bacteria | Pseudomonadota | Gammaproteobacteria | Woeseiales | Woeseiaceae | SZUA-117 | unassigned | GCA_029243005.1 | 89.79 | 0.682 | Outside ANI radius
+bin_40 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | LS-NOB | LS-NOB sp009873635 | GCA_009873635.1 | 98.99 | 0.912 | Same species
+bin_45 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | UBA8687 | UBA8687 sp009873655 | GCA_009873655.1 | 99.54 | 0.909 | Same species
+
 
 ## 11. Extra analysis: Eggnog-Mapper
 
