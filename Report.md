@@ -217,7 +217,7 @@ The expression profiles for each site are summarized in Tables 7 and 8. In site 
 
 Furthermore, a general trend of higher gene expression levels was observed in site D1 (oxic conditions) compared to site D3 (hypoxic conditions), indicating possible metabolic or transcriptional differences influenced by the environmental oxygen levels.
 
-Table 7:
+Table 7: Summary of gene expression in metagenome-assembled bins from site D1 (oxic conditions). The table shows the total number of expressed genes, the number and percentage of hypothetical proteins among them, and the most highly expressed product in each bin along with its expression count.
 | Sample_Bin       | Total_Expressed_Genes | Hypothetical_Proteins | %_Hypothetical | Top_Expressed_Product                                  | Top_Count |
 |------------------|------------------------|------------------------|----------------|--------------------------------------------------------|-----------|
 | D1_bin_11        | 34                     | 4                      | 11.76%         | cytosol aminopeptidase                                 | 171       |
@@ -232,7 +232,7 @@ Table 7:
 | D1_bin_6         | 28                     | 15                     | 53.57%         | hypothetical protein                                   | 424       |
 | D1_bin_7         | 359                    | 203                    | 56.55%         | hypothetical protein                                   | 2848      |
 
-Table 8: 
+Table 8: Summary of gene expression in metagenome-assembled bins from site D3 (hypoxic conditions). The table shows the total number of expressed genes, the number and percentage of hypothetical proteins among them, and the most highly expressed product in each bin along with its expression count.
 | Sample_Bin     | Total_Expressed_Genes | Hypothetical_Proteins | %_Hypothetical | Top_Expressed_Product                                  | Top_Count |
 |----------------|------------------------|------------------------|----------------|--------------------------------------------------------|-----------|
 | D3_bin_10      | 32                     | 8                      | 25.00%         | Alpha-keto acid-binding periplasmic protein TakP       | 52        |
