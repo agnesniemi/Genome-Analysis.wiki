@@ -175,7 +175,7 @@ Location D3 bins: 4, 8, 10, 13, 15, 16, 19, 20, 22, 23, 40, 45
 what the genomes do (and where)
  bin 40 discarded due to lacking material, no tsv or txt file (or gff file)
 
-Table 5: A summary of the prokka annotation result for the selected of bins for location D1.
+Table 5: A summary of the prokka annotation result for the selected bins for location D1.
 Bin | CDS | tRNA | rRNA | tmRNA | Contigs | Bases
 -- | -- | -- | -- | -- | -- | --
 bin_6 | 1191 | 39 | 1 |   | 46 | 1,425,416
@@ -191,7 +191,7 @@ bin_36 | 2288 | 32 |   |   | 501 | 2,847,840
 bin_37 | 2800 | 39 |   | 1 | 549 | 3,130,336
 
 
-Table 6: A summary of the prokka annotation result for the selected of bins for location D3.
+Table 6: A summary of the prokka annotation result for the selected bins for location D3.
 Bin | CDS | tRNA | rRNA | tmRNA | Contigs | Bases
 -- | -- | -- | -- | -- | -- | --
 bin_4 | 1598 | 43 | 1 | 2 | 23 | 1,782,064
@@ -207,8 +207,8 @@ bin_23 | 2705 | 32 | 1 | 1 | 163 | 2,962,654
 bin_45 | 2278 | 21 | 1 | 1 | 280 | 2,311,825
 
 
-
 ## 8. RNA Mapping
+Next, the RNA mapping was conducted to
 
 ## 9. Expression Analysis
 How much the different genes are expressed
