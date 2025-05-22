@@ -165,7 +165,11 @@ Table 4: Quality metrics for the bins obtained from location D3.
 | bin_7 | root (UID1) | 5656 | 56 | 24 | 56 | 0 | 0 | 0 | 0 | 0 | 0.00 | 0.00 | 0.00 |
 | bin_29 | root (UID1) | 5656 | 56 | 24 | 56 | 0 | 0 | 0 | 0 | 0 | 0.00 | 0.00 | 0.00 |
 
-Despite the large portion of small contigs in the assembly, some bins were of sufficient quality for reliably further analysis, although the 
+Despite the large portion of small contigs in the assembly, some bins were of sufficient quality for reliable further analysis, although the majority had a completeness below 70 percent. The bins chosen for continued analysis were those with a completeness above 70 percent and a contamination below 30 percent. Consequently, the bins selected for the different locations were:
+
+D1 bins: 6, 7, 11, 13, 18, 22, 26, 32, 33, 36, 37
+
+D3 bins: 4, 8, 10, 13, 15, 16, 19, 20, 22, 23, 40, 45
 
 ## 7. Annotation
 
