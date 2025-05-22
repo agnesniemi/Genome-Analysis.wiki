@@ -36,6 +36,8 @@ Processing the data from each site separately, the reads were assembled into con
 ## 3. Quality Control of Assembly
 To check the quality of the assembly, QUAST was used. 
 
+
+
 ## 4. Pre-Binning read alignment
 
 ## 5. Binning
