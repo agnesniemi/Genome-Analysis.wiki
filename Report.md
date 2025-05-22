@@ -211,8 +211,11 @@ bin_45 | 2278 | 21 | 1 | 1 | 280 | 2,311,825
 Next, the RNA mapping was conducted to
 
 ## 9. Expression Analysis
-How much the different genes are expressed
-the prokka annotation together with the read counting
+For the expression analysis, read counts were obtained using HTSeq, which utilized the GFF annotation files produced by Prokka in combination with the BAM files generated from RNA mapping. This allowed for quantification of the gene expression across each bin, identifying which genes were expressed and to what extent. However, a number of highly expressed genes were annotated as hypothetical proteins, which could not be functionally resolved using Prokka alone.
+
+The expression profiles for each site are summarized in Tables 7 and 8. In site D1, the most highly expressed genes were predominantly annotated as hypothetical proteins. In contrast, for site D3, the most highly expressed genes included Polyribonucleotide nucleotidyltransferase, two hypothetical proteins, and Chaperone protein DnaK. These annotations could potentially be improved or confirmed through additional functional annotation using tools such as eggNOG-mapper.
+
+Furthermore, a general trend of higher gene expression levels was observed in site D1 (oxic conditions) compared to site D3 (hypoxic conditions), indicating possible metabolic or transcriptional differences influenced by the environmental oxygen levels.
 
 Table 7:
 | Sample_Bin       | Total_Expressed_Genes | Hypothetical_Proteins | %_Hypothetical | Top_Expressed_Product                                  | Top_Count |
