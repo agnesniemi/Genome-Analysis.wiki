@@ -34,7 +34,7 @@ Processing the data from each site separately, the reads were assembled into con
 
 
 ## 3. Quality Control of Assembly
-To check the quality of the assembly, QUAST was used. Since the samples from the different locations were assembled separately, two assemblies were obtained. A summary of quality measures for each assembly, both from location D1 (oxic) and D3 (hypoxic), are found in Table 1 and 2 respectively.
+To check the quality of the assembly, QUAST was used. Since the samples from the different locations were assembled separately, two assemblies were obtained. A summary of quality measures for each assembly, both from location D1 (oxic) and D3 (hypoxic) are found in Table 1 and 2 respectively.
 
 Table 1: Quality measures for the assembly from the oxic location D1.
 | Metric | Value |
@@ -56,7 +56,7 @@ Table 2: Quality measures for the assembly from the hypoxic location D3.
 | N50 | 1368 bp |
 | L50 | 31 985 bp |
 
-
+The measures show fragmented assemblies in both cases, with small N50 and large L50 scores. This means that the assembly resulted in many small contigs, possibly leading to fewer high quality bins later in the pipeline.  
 
 
 ## 4. Pre-Binning read alignment
