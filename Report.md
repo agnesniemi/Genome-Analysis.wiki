@@ -56,14 +56,65 @@ Table 2: Quality measures for the assembly from the hypoxic location D3.
 | N50 | 1368 bp |
 | L50 | 31 985 bp |
 
-The measures show fragmented assemblies in both cases, with small N50 and large L50 scores. This means that the assembly resulted in many small contigs, possibly leading to fewer high quality bins later in the pipeline.  
+The measures show fragmented assemblies in both cases, with small N50 and large L50 scores. This means that the assembly resulted in many small contigs, possibly leading to fewer high quality bins later down the pipeline.  
 
 
 ## 4. Pre-Binning read alignment
+The binning in the upcoming step groups contigs into bins based on two statistics, the coverage the reads and the tetranucleotide frequency. 
+To obtain the coverage, an alignment of the reads to the assembled consensus sequence was necessary. This alignment was performed using the Burrows-Wheeler Aligner (BWA), with the "mem" setting. This setting uses maximum exact matches as a seed and extends the alignment with the affine-gap Smith-Waterman algorithm. Moreover, samtools was used to compress the outputs from the alignment (SAM-file) into binary files (BAM). 
+
 
 ## 5. Binning
+For the binning process, MetaBAT v2.12.1 was employed. Prior to binning, a depth file was generated using jgi_summarize_bam_contig_depths, based on the BAM files obtained from read alignments. This step was crucial for optimizing the binning, particularly given the nature of the assemblies.
+
+The assemblies contained a substantial proportion of short contigs, which can compromise the reliability of tetranucleotide frequency-based clustering. Short contigs provide insufficient sequence length to accurately estimate tetranucleotide frequencies, increasing the likelihood that unrelated contigs exhibit similar patterns by chance. This reduces the discriminatory power of sequence composition in binning.
+
+While MetaBAT by default excludes contigs shorter than 1500 bp, the high number of small contigs in our assemblies resulted in a significant portion of the data being filtered out. As a consequence, the depth file became even more critical, as it provided an alternative, coverage-based metric to support accurate binning of the remaining contigs. 
 
 ## 6. Post-Binning Quality Control
+Evaluation of the bins was executed with CheckW and the result is presented in Table 3 and 4 for the two sites respectively.
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  Bin Id            Marker lineage            # genomes   # markers   # marker sets    0     1    2    3    4    5+   Completeness   Contamination   Strain heterogeneity  
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  bin_4              root (UID1)                 5656         56            24         0     0    0    6    3    47      100.00          540.55              0.98          
+  bin_31         k__Bacteria (UID203)            5449         99            53         3     11   18   29   26   12      94.34           164.99             11.36          
+  bin_18        k__Bacteria (UID1453)            901         171           117         8    160   3    0    0    0       93.59            2.14              33.33          
+  bin_13        k__Bacteria (UID1453)            901         171           117         9    159   3    0    0    0       92.31            2.14               0.00          
+  bin_16         k__Bacteria (UID203)            5449        104            58         34    14   17   20   7    12      89.29           182.76              2.01          
+  bin_7           k__Archaea (UID2)              207         145           103         28   115   2    0    0    0       87.69            1.94              50.00          
+  bin_11    f__Rhodobacteraceae (UID3340)         84         568           330        100   465   3    0    0    0       80.48            0.30              100.00         
+  bin_22     o__Actinomycetales (UID1663)        488         310           185         55   250   5    0    0    0       80.37            1.23              60.00          
+  bin_26      p__Cyanobacteria (UID2143)         129         472           368         99   370   3    0    0    0       80.09            0.54              33.33          
+  bin_32        k__Bacteria (UID2495)            2993        147            91         23   124   0    0    0    0       79.67            0.00               0.00          
+  bin_34       p__Euryarchaeota (UID3)           148         188           125         49    76   59   4    0    0       73.63           42.66              40.85          
+  bin_36        k__Bacteria (UID2565)            2921        142            87         30   111   1    0    0    0       73.08            0.10               0.00          
+  bin_37        k__Bacteria (UID2565)            2921        142            87         32   108   2    0    0    0       73.07            1.25              100.00         
+  bin_33          k__Archaea (UID2)              207         145           103         51    88   6    0    0    0       72.98            5.83               0.00          
+  bin_27          k__Archaea (UID2)              207         149           107         56    37   50   6    0    0       72.81           48.67              30.88          
+  bin_6        p__Euryarchaeota (UID3)           148         188           125         43   145   0    0    0    0       71.60            0.00               0.00          
+  bin_12        k__Bacteria (UID2565)            2921        140            85         32   106   2    0    0    0       69.90            1.28               0.00          
+  bin_5         k__Bacteria (UID2565)            2921        146            90         34   111   1    0    0    0       69.67            1.11               0.00          
+  bin_23     o__Actinomycetales (UID1663)        488         310           185        100   205   5    0    0    0       64.07            2.70              80.00          
+  bin_25       p__Euryarchaeota (UID3)           148         188           125         78    91   19   0    0    0       57.86            8.40              84.21          
+  bin_17        k__Bacteria (UID2565)            2921        142            87         55    86   1    0    0    0       55.27            0.10              100.00         
+  bin_9           k__Archaea (UID2)              207         145           103         70    72   3    0    0    0       54.85            2.91              33.33          
+  bin_15        k__Bacteria (UID2565)            2921        143            87         64    79   0    0    0    0       54.38            0.00               0.00          
+  bin_3    c__Gammaproteobacteria (UID4201)      1164        275           174        143    92   38   2    0    0       52.60           18.71              65.91          
+  bin_24       p__Euryarchaeota (UID3)           148         188           125         81   104   3    0    0    0       51.47            2.40              66.67          
+  bin_20        k__Bacteria (UID2495)            2993        147            91         83    63   1    0    0    0       51.21            1.10               0.00          
+  bin_35         k__Bacteria (UID203)            5449        104            58         48    35   21   0    0    0       48.98            6.43               0.00          
+  bin_28       p__Euryarchaeota (UID3)           148         188           125         96    91   1    0    0    0       43.03            0.80              100.00         
+  bin_8    c__Gammaproteobacteria (UID4274)      112         581           290        342   225   14   0    0    0       40.94            1.96               0.00          
+  bin_19       p__Euryarchaeota (UID3)           148         188           125        134    52   2    0    0    0       29.15            1.60              50.00          
+  bin_10        k__Bacteria (UID3187)            2258        190           119        133    57   0    0    0    0       28.25            0.00               0.00          
+  bin_14          k__Archaea (UID2)              207         145           103        107    33   5    0    0    0       26.92            4.85              20.00          
+  bin_29         k__Bacteria (UID203)            5449        104            58         89    15   0    0    0    0       24.14            0.00               0.00          
+  bin_2          k__Bacteria (UID203)            5449        104            58         85    19   0    0    0    0       23.04            0.00               0.00          
+  bin_1          k__Bacteria (UID203)            5449        104            58         92    10   2    0    0    0       15.52            1.72              100.00         
+  bin_21             root (UID1)                 5656         56            24         54    2    0    0    0    0        2.08            0.00               0.00          
+  bin_30             root (UID1)                 5656         56            24         56    0    0    0    0    0        0.00            0.00               0.00          
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## 7. Annotation
 
