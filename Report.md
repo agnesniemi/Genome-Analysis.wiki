@@ -213,7 +213,7 @@ bin_45 | 2278 | 21 | 1 | 1 | 280 | 2,311,825
 
 
 ## 8. RNA Mapping
-Next, the RNA mapping was conducted to
+Next, RNA mapping was performed to estimate transcript coverage across the assembled bins. The RNA reads were aligned to the binned genomes using BWA mem, and the resulting SAM files were subsequently converted to BAM format to reduce storage requirements. To enable efficient downstream processing, the BAM files were then sorted and indexed.
 
 ## 9. Expression Analysis
 For the expression analysis, read counts were obtained using HTSeq, which utilized the GFF annotation files produced by Prokka in combination with the BAM files generated from RNA mapping. This allowed for quantification of the gene expression across each bin, identifying which genes were expressed and to what extent. However, a number of highly expressed genes were annotated as hypothetical proteins, which could not be functionally resolved using Prokka alone.
