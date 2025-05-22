@@ -167,16 +167,58 @@ Table 4: Quality metrics for the bins obtained from location D3.
 
 Despite the large portion of small contigs in the assembly, some bins were of sufficient quality for reliable further analysis, although the majority had a completeness below 70 percent. The bins chosen for continued analysis were those with a completeness above 70 percent and a contamination below 30 percent. Consequently, the bins selected for the different locations were:
 
-D1 bins: 6, 7, 11, 13, 18, 22, 26, 32, 33, 36, 37
+Location D1 bins: 6, 7, 11, 13, 18, 22, 26, 32, 33, 36, 37
 
-D3 bins: 4, 8, 10, 13, 15, 16, 19, 20, 22, 23, 40, 45
+Location D3 bins: 4, 8, 10, 13, 15, 16, 19, 20, 22, 23, 40, 45
 
 ## 7. Annotation
+what the genomes do (and where)
+ bin 40 discarded due to lacking material, no tsv or txt file (or gff file)
+
+Table 5: A summary of the prokka annotation result for the selected of bins for location D1.
+Bin | CDS | tRNA | rRNA | tmRNA | Contigs | Bases
+-- | -- | -- | -- | -- | -- | --
+bin_6 | 1191 | 39 | 1 |   | 46 | 1,425,416
+bin_7 | 1239 | 31 | 1 |   | 145 | 958,084
+bin_11 | 2193 | 23 |   | 2 | 365 | 2,289,945
+bin_13 | 2294 | 39 | 1 | 1 | 138 | 2,340,631
+bin_18 | 1700 | 26 | 1 |   | 137 | 1,722,972
+bin_22 | 1914 | 36 |   | 1 | 291 | 2,005,761
+bin_26 | 1978 | 33 |   | 1 | 238 | 1,633,364
+bin_32 | 1390 | 24 | 1 | 1 | 174 | 1,519,317
+bin_33 | 1265 | 33 | 1 |   | 155 | 1,024,487
+bin_36 | 2288 | 32 |   |   | 501 | 2,847,840
+bin_37 | 2800 | 39 |   | 1 | 549 | 3,130,336
+
+
+Table 6: A summary of the prokka annotation result for the selected of bins for location D3.
+Bin | CDS | tRNA | rRNA | tmRNA | Contigs | Bases
+-- | -- | -- | -- | -- | -- | --
+bin_4 | 1598 | 43 | 1 | 2 | 23 | 1,782,064
+bin_8 | 1497 | 33 | 1 |   | 158 | 1,754,155
+bin_10 | 2423 | 36 | 1 | 1 | 46 | 2,505,410
+bin_13 | 1367 | 29 | 1 |   | 181 | 1,483,244
+bin_15 | 2768 | 46 |   | 1 | 276 | 3,570,631
+bin_16 | 2163 | 25 | 2 |   | 374 | 2,483,483
+bin_19 | 2468 | 38 | 1 |   | 184 | 2,522,454
+bin_20 | 2225 | 41 | 1 |   | 62 | 2,564,442
+bin_22 | 2685 | 41 | 1 |   | 182 | 2,907,704
+bin_23 | 2705 | 32 | 1 | 1 | 163 | 2,962,654
+bin_45 | 2278 | 21 | 1 | 1 | 280 | 2,311,825
+
+
 
 ## 8. RNA Mapping
 
 ## 9. Expression Analysis
+How much the different genes are expressed
 
 ## 10. Taxonomic ID
+phylogenetic placement of bin
+
+## 11. Extra analysis: Eggnog-Mapper
+
+## 12. Extra analysis: Abundance with BWA
 
 ## Summary and Conclusions
+together: who does what and how much at the different locations
