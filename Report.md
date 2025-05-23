@@ -297,13 +297,16 @@ To enhance the functional annotation provided by Prokka and obtain information o
 
 **Insert some table similar to the ones in the functional annotation using only prokka but with the refined products**
 
+When analyzing the distribution of expressed COG (Clusters of Orthologous Groups) categories across the two sampling locations, one notable difference is the relative abundance of category C, which corresponds to Energy production and conversion. A comparison between the oxic site (D1), illustrated in Figure 3, and the hypoxic site (D3), shown in Figure 4, reveals a substantially higher representation of this category at the oxic site. This observation is consistent with biological expectations, as aerobic environments generally support more efficient energy generation processes, such as oxidative phosphorylation, which are less prominent or absent under hypoxic conditions. The higher availability of oxygen at D1 likely facilitates increased metabolic activity and energy production, which is reflected in the greater expression of genes associated with energy metabolism.
 
 ![COG_expression_pie_D1](https://github.com/user-attachments/assets/c7de8e70-04fc-43c6-9867-1bf12ec7c67e)
-Figure 3: A pie chart revealing the distribution of COG categories of all species (bins) combined for location D1. 
+
+Figure 3: A pie chart revealing the distribution of combined expression of different COG categories of all species (bins) for location D1. 
 
 
 ![COG_expression_pie_D3](https://github.com/user-attachments/assets/3f7df987-e4bb-40ec-9f26-bc745b122800)
-Figure 4: A pie chart revealing the distribution of COG categories of all species (bins) combined for location D3. 
+
+Figure 4: A pie chart revealing the distribution of combined expression of different COG categories of all species (bins) for location D3. 
 
 
 
