@@ -313,7 +313,6 @@ Table 11: A refined functional annotation for the bins related to location D1.
 | D1_bin_7   | 359                   | 203                  | 57.18%         | hypothetical protein                  | PFAM Ammonia monooxygenase methane monooxygenase, subunit C                                              | 2848      |
 
 Table 11: A refined functional annotation for the bins related to location D3.
-Table
 | Sample_Bin | Total_Expressed_Genes | Hypothetical_Proteins | %_Hypothetical | Top_Expressed_Product                          | Top_eggNOG_Description                                                                                             | Top_Count |
 |------------|-----------------------|----------------------|----------------|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-----------|
 | D3_bin_10  | 32                    | 8                    | 28.57%         | Alpha-keto acid-binding periplasmic protein TakP | Part of the tripartite ATP-independent periplasmic (TRAP) transport system                                          | 52        |
