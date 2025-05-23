@@ -1,7 +1,7 @@
 # Project Report
 
 
-## 0. Introduction
+## 0. Initial notes
 - For precise implementation details, please consult the code section.
 - The samples from the different sites were handled separately through the entire process to enable a comparison at the end. 
 
