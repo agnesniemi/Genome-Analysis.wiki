@@ -295,7 +295,7 @@ bin_45 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | UBA8687 
 ## 11. Extra analyses
 To enhance the functional annotation provided by Prokka and obtain information on the expression of specific gene groups, the output from HTSeq was integrated with additional analyses performed using eggNOG-mapper. The resulting annotations were compared alongside those from Prokka to assess their consistency and to help resolve annotations previously labeled as hypothetical proteins.
 
-Table of refining the taxonomic id of some proteins TBA soon
+Table of refined functional annotation TBA soon
 
 Moreover, also using eggNOG-mapper, information about COG (Clusters of Orthologous Groups) categories were obtained. When analyzing the distribution of expressed COG categories across the two sampling locations, one notable difference is the relative abundance of category C, which corresponds to Energy production and conversion. A comparison between the oxic site (D1), illustrated in Figure 3, and the hypoxic site (D3), shown in Figure 4, reveals a substantially higher representation of this category at the oxic site. This observation is consistent with biological expectations, as aerobic environments generally support more efficient energy generation processes, such as oxidative phosphorylation, which are less prominent or absent under hypoxic conditions. The higher availability of oxygen at D1 likely facilitates increased metabolic activity and energy production, which is reflected in the greater expression of genes associated with energy metabolism.
 
@@ -308,7 +308,3 @@ Figure 3: A pie chart revealing the distribution of combined expression of diffe
 
 Figure 4: A pie chart revealing the distribution of combined expression of different COG categories of all species (bins) for location D3. 
 
-
-
-## Summary and Conclusions
-together: who does what, and how much, at the different locations
