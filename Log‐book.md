@@ -22,15 +22,10 @@
 |16-05-2025 | Working on the taxonomic ID analysis with GTDB-Tk | 2 |
 |19-05-2025 | Answering questions for grade 4 | 6 |
 |21-05-2025 | Working on Wiki report | 6 |
-|23-05-2025 | Working on Wiki report | 15 |
-
-
-* The bins chosen were the ones with a completeness above 70% and a contamination less than 30%.
-
-
+|22-05-2025 | Working on Wiki report | 15 |
+|23-05-2025 | Working on Wiki report | 4 |
 
 
 To do next: 
 
-1. Finish wiki
-2. Upload final version of all scripts
+1. Prepare presentation
