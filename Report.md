@@ -292,9 +292,13 @@ bin_40 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | LS-NOB |
 bin_45 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | UBA8687 | UBA8687 sp009873655 | GCA_009873655.1 | 99.54 | 0.909 | Same species
 
 
-## 11. Extra analysis: Eggnog-Mapper
+## 11. Extra analyses
 
-## 12. Extra analysis: Abundance with BWA
+Eggnog-Mapper
+eggNOG-mapper
+
+
+
 
 ## Summary and Conclusions
 together: who does what and how much at the different locations
