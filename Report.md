@@ -293,12 +293,19 @@ bin_45 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | UBA8687 
 
 
 ## 11. Extra analyses
+To enhance the functional annotation provided by Prokka and obtain information on the expression of specific gene groups, the output from HTSeq was integrated with additional analyses performed using eggNOG-mapper. The resulting annotations were compared alongside those from Prokka to assess their consistency and to help resolve annotations previously labeled as hypothetical proteins.
 
-Eggnog-Mapper
-eggNOG-mapper
+**Insert some table similar to the ones in the functional annotation using only prokka but with the refined products**
 
+
+![COG_expression_pie_D1](https://github.com/user-attachments/assets/c7de8e70-04fc-43c6-9867-1bf12ec7c67e)
+Figure 3: A pie chart revealing the distribution of COG categories of all species (bins) combined for location D1. 
+
+
+![COG_expression_pie_D3](https://github.com/user-attachments/assets/3f7df987-e4bb-40ec-9f26-bc745b122800)
+Figure 4: A pie chart revealing the distribution of COG categories of all species (bins) combined for location D3. 
 
 
 
 ## Summary and Conclusions
-together: who does what and how much at the different locations
+together: who does what, and how much, at the different locations
