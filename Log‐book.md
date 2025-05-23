@@ -21,7 +21,8 @@
 |14-05-2025 | Working on the expression analysis script (HtSeq) | 4 |
 |16-05-2025 | Working on the taxonomic ID analysis with GTDB-Tk | 2 |
 |19-05-2025 | Answering questions for grade 4 | 6 |
-|20-05-2025 | Preparing MultiQC script for more presentable data of FastQC | 2 |
+|21-05-2025 | Working on Wiki report | 6 |
+|23-05-2025 | Working on Wiki report | 15 |
 
 
 * The bins chosen were the ones with a completeness above 70% and a contamination less than 30%.
@@ -32,5 +33,3 @@
 To do next: 
 
 1. Finish wiki
-2. Eggnogg mapper?
-3. Abundance analysis of bins (with bwa)
