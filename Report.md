@@ -293,7 +293,9 @@ bin_45 | Bacteria | Nitrospinota | Nitrospinia | Nitrospinales | VA-1 | UBA8687 
 
 
 ## 11. Extra analyses
-To enhance the functional annotation provided by Prokka and obtain information on the expression of specific gene groups, the output from HTSeq was integrated with additional analyses performed using eggNOG-mapper. The resulting annotations were compared alongside those from Prokka to assess their consistency and to help resolve annotations previously labeled as hypothetical proteins.
+To enhance the functional annotation provided by Prokka and obtain information on the expression of specific gene groups, the output from HTSeq was integrated with additional analyses performed using eggNOG-mapper. The resulting annotations were compared alongside those from Prokka to assess their consistency and to help resolve annotations previously labeled as hypothetical proteins. 
+
+In Table 11 and 12, the previous annotations have been refined using eggNOG-mapper, although only three of the earlier hypothetical proteins could be resolved, all in location D1; namely a Multicopper oxidase in bin 33, a Patatin-like phospholipase for bin 37 and lastly PFAM Ammonia monooxygenase methane monooxygenase for bin 7.
 
 Table 11: A refined functional annotation for the bins related to location D1.
 | Sample_Bin | Total_Expressed_Genes | Hypothetical_Proteins | %_Hypothetical | Top_Expressed_Product                  | Top_eggNOG_Description                                                                                   | Top_Count |
